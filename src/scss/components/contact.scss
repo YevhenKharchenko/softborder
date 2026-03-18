@@ -1,13 +1,22 @@
 .contact-section {
+  background: #ade5f6;
+  background-image: url(../img/contact/contact-img-mob.png);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: auto;
+
+  @include media(desktop) {
+    background-image: url(../img/contact/contact-img-desk.png);
+  }
 }
 
 .contact-bg-wrapper {
-  padding-top: 40px;
-  padding-bottom: 48px;
+  padding-top: 32px;
+  padding-bottom: 266px;
 
   @include media(desktop) {
-    padding-top: 40px;
-    padding-bottom: 56px;
+    padding-top: 24px;
+    padding-bottom: 940px;
   }
 }
 
@@ -26,46 +35,39 @@
 
 .contact-content-wrapper {
   @include media(desktop) {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 24px;
   }
 }
 
 .contact-text {
-  font-family: 'Mulish', sans-serif;
+  font-family: 'Nunito', sans-serif;
   font-weight: 400;
   font-size: 14px;
-  line-height: 1.5;
+  line-height: 1.4;
   text-align: center;
-  color: #191c2e;
-  margin-bottom: 20px;
+  color: #221638;
+  margin-bottom: 16px;
 
   @include media(desktop) {
-    font-size: 16px;
-    margin-bottom: 0;
   }
 }
 
 .contact-email-link {
-  font-family: 'Mulish', sans-serif;
+  font-family: 'Nunito', sans-serif;
   font-weight: 400;
   font-size: 14px;
-  line-height: 1.5;
-  color: #191c2e;
+  line-height: 1.4;
+  color: #221638;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 24px;
+  gap: 12px;
 
   @include media(desktop) {
-    font-size: 16px;
   }
 }
 
 .email-icon {
-  min-width: 24px;
+  min-width: 20px;
 
   @include media(desktop) {
   }

@@ -1,5 +1,15 @@
+.privacy-body {
+  .footer-bg-wrapper {
+    background-image: url(../img/common/wave-top-light-mob.png);
+
+    @include media(desktop) {
+      background-image: url(../img/common/wave-top-light-desk.png);
+    }
+  }
+}
+
 .policy-section {
-  background: #dbe2f0;
+  background: #eaf6fe;
   padding-top: 104px;
   padding-bottom: 40px;
 
@@ -10,26 +20,24 @@
 }
 
 .policy-main-title {
-  font-family: 'Mulish', sans-serif;
-  font-weight: 700;
+  text-shadow: 0 2px 2px rgba(34, 22, 56, 0.5);
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
   font-size: 32px;
-  line-height: 1.5;
   text-align: center;
-  color: #212d44;
+  color: #993ba8;
   margin-bottom: 40px;
 
   @include media(desktop) {
-    font-size: 64px;
-    margin-bottom: 48px;
+    font-size: 48px;
   }
 }
 
 .policy-title {
-  font-family: 'Mulish', sans-serif;
+  font-family: 'Nunito', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  line-height: 1.5;
-  color: #191c2e;
+  color: #221638;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -37,11 +45,10 @@
 }
 
 .policy-text {
-  font-family: 'Mulish', sans-serif;
+  font-family: 'Nunito', sans-serif;
   font-weight: 400;
   font-size: 14px;
-  line-height: 1.5;
-  color: #191c2e;
+  color: #221638;
 
   &:not(:last-child) {
     margin-bottom: 16px;
@@ -57,11 +64,10 @@
 }
 
 .policy-item {
-  font-family: 'Mulish', sans-serif;
+  font-family: 'Nunito', sans-serif;
   font-weight: 400;
   font-size: 14px;
-  line-height: 1.5;
-  color: #191c2e;
+  color: #221638;
   margin-bottom: 8px;
 
   &:last-child {
