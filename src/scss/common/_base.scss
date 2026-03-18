@@ -1,0 +1,86 @@
+:root {
+  font-family: 'Nunito', sans-serif;
+  color: $_main_color;
+  background: $_main_bg_color;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.visually-hidden {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  margin: -1px;
+}
+
+.container {
+  width: 100%;
+  max-width: 375px;
+  padding-right: 16px;
+  padding-left: 16px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 1440px;
+    padding-right: 80px;
+    padding-left: 80px;
+  }
+}
+
+.section {
+  scroll-margin-top: 40px;
+
+  @include media(desktop) {
+    scroll-margin-top: 50px;
+  }
+}
+
+.section-title-wrapper {
+  border-bottom: 1px solid #f08b40;
+  padding-top: 64px;
+  padding-bottom: 16px;
+
+  @include media(desktop) {
+    padding-top: 72px;
+  }
+}
+
+.section-title {
+  box-shadow: 0 4px 8px 6px rgba(34, 22, 56, 0.3);
+  background: #794b9a;
+  border-radius: 0 0 24px 0;
+  padding: 40px 16px 16px;
+
+  @include media(desktop) {
+    border-radius: 16px;
+    padding: 12px 8px;
+  }
+}
+
+.section-title-span {
+  text-shadow: 0 2px 0 0 rgba(34, 22, 56, 0.5);
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  color: #eaf6fe;
+
+  @include media(desktop) {
+    font-size: 14px;
+    text-align: center;
+  }
+}
